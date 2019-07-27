@@ -7,7 +7,7 @@
 1. forwarding references
 1. **initializer lists**
 **1. static assertions**
-**1. auto**
+1. auto**
 **1. lambda expressions**
 **1. decltype**
 1. template aliases
